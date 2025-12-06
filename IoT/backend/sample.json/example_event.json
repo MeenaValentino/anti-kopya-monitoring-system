@@ -1,0 +1,8 @@
+{
+  "event_id": "evt_001",
+  "event_type": "suspicious_movement",
+  "confidence": 0.92,
+  "timestamp": 1712345678,
+  "student_id": "unknown",
+  "snapshot": "data:image/jpeg;base64,...."
+}

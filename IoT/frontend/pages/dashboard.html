@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Anti-Kopya Monitoring Dashboard</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+</head>
+
+<body class="bg-slate-900 text-gray-200 p-8">
+
+    <!-- BACK TO HOME BUTTON -->
+    <button onclick="window.location.href='home.html'"
+        class="mb-8 bg-gray-700 hover:bg-gray-600 text-white px-4 py-2 rounded-xl shadow-md transition">
+        ⟵ Back to Home
+    </button>
+
+    <!-- PAGE HEADER -->
+    <h1 class="text-4xl font-extrabold mb-4 text-indigo-400">
+        Anti-Kopya — Real-Time Cheating Alerts
+    </h1>
+
+    <p class="text-gray-400 mb-8">
+        Monitoring suspicious movements detected by Raspberry Pi or simulation mode.
+    </p>
+
+    <!-- MAIN CONTENT GRID -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+        <!-- ALERTS LIST -->
+        <div class="bg-gray-800 p-6 rounded-xl shadow-xl border border-gray-700">
+            <h2 class="text-2xl font-bold mb-4 text-red-400">Incoming Alerts</h2>
+
+            <div id="alerts-container" class="space-y-4 max-h-[600px] overflow-y-auto">
+                <p class="text-gray-500 italic">Waiting for events...</p>
+            </div>
+        </div>
+
+        <!-- SNAPSHOT VIEWER -->
+        <div class="bg-gray-800 p-6 rounded-xl shadow-xl border border-gray-700">
+            <h2 class="text-2xl font-bold mb-4 text-indigo-400">Latest Snapshot</h2>
+
+            <div class="border border-gray-600 rounded-xl overflow-hidden">
+                <img id="snapshot-img"
+                     src="https://placehold.co/600x400/1e293b/ffffff?text=No+Snapshot+Yet"
+                     class="w-full object-cover cursor-pointer">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ZOOM MODAL -->
+    <div id="modal" class="hidden fixed inset-0 bg-black/70 flex items-center justify-center p-4">
+        <img id="modal-img" class="max-w-3xl rounded-xl shadow-2xl border-4 border-indigo-500">
+    </div>
+
+    <!-- Firebase Config + Dashboard Logic -->
+    <script src="../js/firebase-config.js"></script>
+    <script src="../js/dashboard.js"></script>
+
+    <!-- Snapshot Zoom Script -->
+    <script>
+        document.getElementById("snapshot-img").onclick = function () {
+            const modal = document.getElementById("modal");
+            const modalImg = document.getElementById("modal-img");
+
+            modalImg.src = this.src;
+            modal.classList.remove("hidden");
+
+            modal.onclick = () => modal.classList.add("hidden");
+        };
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Anti-Kopya System Menu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-900 text-gray-200 p-10">
+
+    <h1 class="text-4xl font-extrabold text-indigo-400 mb-10">
+        Anti-Kopya System Control Panel
+    </h1>
+
+    <p class="text-gray-400 mb-8">
+        Choose a module to open. This menu helps panelists easily switch between all system features.
+    </p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- ROOM GALLERY -->
+        <div onclick="window.location.href='navigate.html'"
+             class="bg-gray-800 p-6 rounded-2xl shadow-xl border border-gray-700 cursor-pointer hover:scale-105 transition">
+            <h2 class="text-2xl font-bold text-indigo-400 mb-2">Room Gallery</h2>
+            <p class="text-gray-300">View available rooms and select where to monitor.</p>
+        </div>
+
+        <!-- LIVE CAMERA MONITORING -->
+        <div onclick="window.location.href='livecam.html#room=101'"
+             class="bg-gray-800 p-6 rounded-2xl shadow-xl border border-gray-700 cursor-pointer hover:scale-105 transition">
+            <h2 class="text-2xl font-bold text-green-400 mb-2">Live Camera Monitoring</h2>
+            <p class="text-gray-300">Room 101 — Real-time motion detection & screenshots.</p>
+        </div>
+
+        <!-- REAL-TIME ALERT DASHBOARD -->
+        <div onclick="window.location.href='dashboard.html'"
+             class="bg-gray-800 p-6 rounded-2xl shadow-xl border border-gray-700 cursor-pointer hover:scale-105 transition">
+            <h2 class="text-2xl font-bold text-red-400 mb-2">Alert Dashboard</h2>
+            <p class="text-gray-300">View cheating alerts from Raspberry Pi or simulation.</p>
+        </div>
+
+        <!-- ROOM VIDEO -->
+        <div onclick="window.location.href='roomvideo.html'"
+             class="bg-gray-800 p-6 rounded-2xl shadow-xl border border-gray-700 cursor-pointer hover:scale-105 transition">
+            <h2 class="text-2xl font-bold text-yellow-400 mb-2">Room Video Logs</h2>
+            <p class="text-gray-300">View saved exam room videos or playback.</p>
+        </div>
+
+        <!-- VALIDATION -->
+        <div onclick="window.location.href='validation.html'"
+             class="bg-gray-800 p-6 rounded-2xl shadow-xl border border-gray-700 cursor-pointer hover:scale-105 transition">
+            <h2 class="text-2xl font-bold text-blue-400 mb-2">System Validation</h2>
+            <p class="text-gray-300">Accuracy, Latency, Reliability test results.</p>
+        </div>
+
+        <!-- LOGIN -->
+        <div onclick="window.location.href='login.html'"
+             class="bg-gray-800 p-6 rounded-2xl shadow-xl border border-gray-700 cursor-pointer hover:scale-105 transition">
+            <h2 class="text-2xl font-bold text-purple-400 mb-2">Login Page</h2>
+            <p class="text-gray-300">Admin / Handler login interface.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

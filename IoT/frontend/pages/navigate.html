@@ -1,0 +1,41 @@
+<body class="bg-slate-900 text-gray-200 p-8">
+
+    <!-- BACK TO HOME BUTTON -->
+    <button onclick="window.location.href='home.html'"
+            class="mb-8 bg-gray-700 hover:bg-gray-600 text-white px-4 py-2 rounded-xl shadow-md transition">
+        ⟵ Back to Home
+    </button>
+
+    <h1 class="text-4xl font-extrabold mb-8 text-indigo-400">Anti-Kopya Exam Room Gallery</h1>
+    <p class="mb-6 text-gray-400">Select a room to begin monitoring. Only Room 101 has a live camera connected.</p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8">
+
+        <!-- ROOM 101 -->
+        <div
+            class="bg-gray-800 rounded-2xl shadow-xl p-6 cursor-pointer hover:scale-[1.02] transition border border-gray-700"
+            onclick="window.location.href='livecam.html#room=101'">
+            
+            <img src="https://placehold.co/600x350/3b82f6/ffffff?text=Room+101+LIVE"
+                 class="rounded-lg mb-4">
+
+            <h2 class="text-2xl font-bold text-indigo-400">Exam Hall Alpha</h2>
+            <p class="text-sm text-green-400 font-semibold">Room 101 — LIVE CAMERA ONLINE</p>
+        </div>
+
+        <!-- ROOM 102 -->
+        <div
+            class="bg-gray-800 rounded-2xl shadow-xl p-6 cursor-pointer hover:scale-[1.02] transition border border-gray-700"
+            onclick="window.location.href='livecam.html#room=102'">
+            
+            <img src="https://placehold.co/600x350/475569/ffffff?text=Room+102+Offline"
+                 class="rounded-lg mb-4">
+
+            <h2 class="text-2xl font-bold text-gray-300">Lab Beta</h2>
+            <p class="text-sm text-red-400 font-semibold">Room 102 — CAMERA OFFLINE</p>
+        </div>
+
+    </div>
+
+    <script src="../js/navigate.js"></script>
+</body>
